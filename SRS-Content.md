@@ -11,6 +11,18 @@ In our country we have seen that groceries, foods are available in online but in
 * Sales and Marketing Teams
 
 ## 1.3 Intended Use 
+### Developers: 
+They can use this SRS for better understanding of the project, the functionality of the project. If the project need any improvement in any part or need to add any extra features they can do it easily. 
+
+### Testers: 
+Basically they will search for the bug of the projects and tell the developers where they have to work on. SRS play a vital role for the testers, because from the SRS they will easily understand where is the bug of this project, which part the developer team should improve. 
+
+### Project Managers: 
+They will know about what is the outcome of this project, what is the scope of work of this project and what is the sustainability of this project. Overall they can get an idea about the project in a very short time by the purpose and scope of the product. 
+
+### Sales and marketing Teams: 
+From the SRS the Sales and marketing Teams can easily get an idea about what they are going to sale or promote. Also which features are available in this project, it will help them to convince their customer to grab their attention of the easy use of the solution. 
+
 ## 1.4 Product Scope 
 ## 1.5 Risk Definitions 
 # 2. Overall Description 
