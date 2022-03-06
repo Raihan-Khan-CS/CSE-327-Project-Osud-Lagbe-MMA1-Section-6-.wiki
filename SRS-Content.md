@@ -3,7 +3,13 @@ In our country we have seen that groceries, foods are available in online but in
 
 ## 1.1 Purpose 
 **“Osud Lagbe”** is a web-based ecommerce application where consumer can buy medicine through their online order. It is a one-stop solution where people can find various medicines including COVID-19 related medicines and other items in this online platform. Besides medicine, here you can also find other health care products like food supplements, birth control products, hair care products, skincare products, beauty products, etc. People can order their required medicines or other medical related available items from online and the delivery support will provide the products door to door for the users. Using this system user can get their needed medicine without leaving home. They can save money and they do not need to go out in this pandemic situation to buy medicine. So the online medicine delivery system is very helpful and it will act as a blessing for the people. 
+
 ## 1.2 Intended Audience 
+* Developers 
+* Testers 
+* Project Managers
+* Sales and Marketing Teams
+
 ## 1.3 Intended Use 
 ## 1.4 Product Scope 
 ## 1.5 Risk Definitions 
