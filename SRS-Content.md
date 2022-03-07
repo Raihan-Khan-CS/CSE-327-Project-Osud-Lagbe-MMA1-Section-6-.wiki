@@ -28,7 +28,9 @@ From the SRS the Sales and marketing Teams can easily get an idea about what the
 # 2. Overall Description 
 ## 2.1 User Classes and Characteristics 
 ## 2.2 User Needs 
-## 2.3 Operating Environment 
+## 2.3 Operating Environment
+It is a web application so it will work when the system is connected to the internet. The User can use the application using the given ID. ID will provide, when the user registers.
+ 
 ## 2.4 Constraints 
 ## 2.5 Assumptions  
 # 3. Requirements 
