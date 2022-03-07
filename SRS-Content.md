@@ -25,8 +25,31 @@ From the SRS the Sales and marketing Teams can easily get an idea about what the
 
 ## 1.4 Product Scope 
 ## 1.5 Risk Definitions 
-# 2. Overall Description 
+# 2. Overall Description
+We are going to build a web-based e-commerce application.  Here we are going to provide medicine all over our country anytime, anywhere. We are going to provide all types of medicine and health care products that are authentic so people must be interested in this and feel safe to buy this. The product will support multiple target platforms (Android & Web).
+
+In Bangladesh, there is very few online medicines service.  Many people nowadays, don’t want to go outside for buying a product. They are very much dependent on the online platform. Rather than we also think about our recent pandemic situation that people get their medicine in the home. 
+
+This platform is for all kinds of people in our country.  we think about students, housewives, and girls customers as well. The user is simply anyone that has access to the Internet and a web browser. It is assumed that the user is familiar enough with a computer to operate the browser, keyboard, and mouse and is capable of browsing too, from, and within simple websites and we assure you that it’s easy to use.
+ 
 ## 2.1 User Classes and Characteristics 
+The product will include two user classes.
+
+### Admin: 
+Admin will control all over the platform. Admin will manage customer status, product details, shopping cart store, order arrangement, payment system, delivery process, and all. Admin will also handle accounts. Admin will handle public notification as well and what should we will add to the cart and what we should delete and update. 
+
+### Customer: 
+The customer will work as a user. we will provide the customer with a user account. Customers can choose a product and can buy a product. we provide cash on delivery and bkash.
+
+### Others: 
+Anyone can view our websites. They can view our products. If they want they can contact us as we will add the contact us option and if they have any questions they can check our FAQ
+
+
+We have a primary user on a regular basis. We have no secondary user. The customer and admin is the only primary user. Admin will provide his own supply. 
+
+
+We will always fulfill our customer’s needs. If anyone provides his/her prescription status we will provide that. Our main service is we will active 24/7 and our service is fast
+
 ## 2.2 User Needs 
 ## 2.3 Operating Environment
 It is a web application so it will work when the system is connected to the internet. The User can use the application using the given ID. ID will provide, when the user registers.
