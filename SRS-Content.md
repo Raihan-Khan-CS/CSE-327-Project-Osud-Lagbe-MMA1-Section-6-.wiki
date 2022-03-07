@@ -35,4 +35,23 @@ It is a web application so it will work when the system is connected to the inte
 ## 2.5 Assumptions  
 # 3. Requirements 
 ## 3.1 Functional Requirements 
+
+### Registration
+If the customer wants to medicine then he/she must be registered, an unregistered user can’t go to the shopping cart. Users can create a profile by using their name, email address, phone.
+
+### Login
+Customer logins to the system by entering valid user id and password for the shopping. By using one email address or phone number, the user can create only one account.
+
+### Changes to Cart
+Changes to cart means the customer after login or registration can make an order or cancel the order of the product from the shopping cart. If the medicines are available then they can select and add these medicines to the cart. After adding medicines into the cart to confirm their order, they have to give email, phone number, and mailing address for delivering the medicine.
+
+### Payment
+In this system, we are dealing with the mode of payment by Cash On Delivery and Bkash Sent money. We will extend this to credit cards, debit cards, and SSL Gateway for mobile payment, etc. in the future.
+
+### Logout 
+After ordering medicine the customer has to log out. Users can track the medicine into the system.
+
+
+### Admin
+Admin can log in to the system by using Admin ID and password. Admin can see all the functions. Admin can update the medicine list. Admin also can add or modify or delete any information from the system. Admin can receive the medicine order list by one by one user.
 ## 3.2 Non Functional Requirements 
