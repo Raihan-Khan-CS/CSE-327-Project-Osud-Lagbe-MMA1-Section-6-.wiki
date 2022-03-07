@@ -10,8 +10,8 @@ We will complete our SRS content the day after tomorrow
 
 Decisions Needed
 ================
-Decision will take about what we will use in our frontend, backend, and database.
-Decision will take how we will complete our SRS 
+Decision will take about the overall content
+Decision will take how we will complete our SRS by tomorrow (8th March 2022)
 
 
 
@@ -20,6 +20,6 @@ Decision will take how we will complete our SRS
 
 
 *	Need to learn how to upload, fork, and other things about GitHub
-*	Assign two people to design our ER diagram 
-*	Assign two people to discuss the framework 
+*	how the overall project work 
+*       what we will show our progress
 
