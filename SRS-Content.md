@@ -24,6 +24,27 @@ They will know about what is the outcome of this project, what is the scope of w
 From the SRS the Sales and marketing Teams can easily get an idea about what they are going to sale or promote. Also which features are available in this project, it will help them to convince their customer to grab their attention of the easy use of the solution. 
 
 ## 1.4 Product Scope 
+**“Osud Lagbe”** is an online-based medicine delivery service where customers can buy medicine through their online order. By using this web-based applications user will get an online service which are easier, faster, and trustworthy. 
+
+### Benefits
+* Secure registration and profile management facilities for Customers. 
+* Adequate searching mechanisms for easy and quick access to particular products and services.
+* Creating a Shopping cart so that customers can shop ‘n’ no. of items and checkout finally with the entire shopping carts. Customers can add or delete items in the cart.
+* Regular updates to registered customers of the OFS about new arrivals.
+* Uploading ‘Most Purchased’ Items in each category of products in the Shop.
+* Strategic data and graphs for Administrators about the items that are popular in each category. 
+* Maintaining database of regular customers of different needs.
+* Shop employees are responsible for internal affairs like processing orders, assure home delivery, getting customer's delivery-time feedback, updating order's status and answering client's queries online.
+* Customers can give feedback for the product or service which they have purchased. 
+* Online payment option initially through bKash and cash on delivery. 
+
+### Objectives 
+* To delivery medicine to our customers at any time. 
+* Remove the hassle of our customer to come to the dispensary physically. 
+
+### Goal 
+Our goal is to provide a hassle free and trust worthy medicine delivery to our customers, where all of the products are 100% authentic. 
+
 ## 1.5 Risk Definitions 
 # 2. Overall Description
 We are going to build a web-based e-commerce application.  Here we are going to provide medicine all over our country anytime, anywhere. We are going to provide all types of medicine and health care products that are authentic so people must be interested in this and feel safe to buy this. The product will support multiple target platforms (Android & Web).
