@@ -56,7 +56,16 @@ It is a web application so it will work when the system is connected to the inte
  
 ## 2.4 Constraints 
 ## 2.5 Assumptions  
+ • Each user must have a valid user id and password 
+
+ • Medicine must have to be available in stock to order
+
+ • User have to login to his account or signup if it's his/her first time to add his/her desired medicines to cart 
+
+ • Order will be confirmed only after confirming payment system confirmation.
+
 # 3. Requirements 
+
 ## 3.1 Functional Requirements 
 
 ### Registration
