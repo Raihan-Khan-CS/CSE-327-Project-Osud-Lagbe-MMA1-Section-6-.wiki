@@ -46,6 +46,11 @@ From the SRS the Sales and marketing Teams can easily get an idea about what the
 Our goal is to provide a hassle free and trust worthy medicine delivery to our customers, where all of the products are 100% authentic. 
 
 ## 1.5 Risk Definitions 
+* As it is a online medicine supply service there is a risk of illegal uses of drug. 
+* We don't have any age restrictions to order medicine. 
+* Nobody can use the system if they are not using internet. 
+* False order can be placed. 
+
 # 2. Overall Description
 We are going to build a web-based e-commerce application.  Here we are going to provide medicine all over our country anytime, anywhere. We are going to provide all types of medicine and health care products that are authentic so people must be interested in this and feel safe to buy this. The product will support multiple target platforms (Android & Web).
 
