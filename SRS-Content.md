@@ -78,7 +78,7 @@ We will always fulfill our customer’s needs. If anyone provides his/her prescr
 
 ## 2.2 User Needs 
 
-Users will have access to a dashboard that lists all of the product's functions (features). In the event of an emergency, Covid-19 patients will use this app. They can get online consultations with doctors, emergency oxygen, emergency ambulance, and emergency plasma services by using this program. They must also be aware of ways to avoid contracting the virus. They can seek a test at home for Covid-19 if they need it. Those who are experiencing symptoms can request a test via the internet. The medical team will gather their samples and return home. Doctors, hospital employees, and emergency service providers, on the other hand, will be able to contact with users using this app. In this section, tell us what you'd like to change. After that, press the button
+Users will have access to a dashboard that lists all of the product's functions (features). In the event of an emergency, Covid-19 patients will use this app. They can get online consultations with doctors, emergency oxygen, emergency ambulance, and emergency plasma services by using this program. They must also be aware of ways to avoid contracting the virus. They can seek a test at home for Covid-19 if they need it. Those who are experiencing symptoms can request a test via the internet. The medical team will gather their samples and return home. Doctors, hospital employees, and emergency service providers, on the other hand, will be able to contact with users using this app. 
 
 ## 2.3 Operating Environment
 It is a web application so it will work when the system is connected to the internet. The User can use the application using the given ID. ID will provide, when the user registers.
