@@ -55,6 +55,20 @@ We will always fulfill our customer’s needs. If anyone provides his/her prescr
 It is a web application so it will work when the system is connected to the internet. The User can use the application using the given ID. ID will provide, when the user registers.
  
 ## 2.4 Constraints 
+• System is wirelessly networked with an encryption
+
+• System is only accessible throughout the world via internet browser. 
+
+• Database is password protected.
+
+• Should use less RAM and processing power.
+
+• Each user should have an individual ID and
+password.
+
+• Only the administrator can access the whole
+system.
+
 ## 2.5 Assumptions  
  • Each user must have a valid user id and password 
 
