@@ -100,4 +100,24 @@ After ordering medicine the customer has to log out. Users can track the medicin
 
 ### Admin
 Admin can log in to the system by using Admin ID and password. Admin can see all the functions. Admin can update the medicine list. Admin also can add or modify or delete any information from the system. Admin can receive the medicine order list by one by one user.
+
 ## 3.2 Non Functional Requirements 
+### Performance Requirements
+* The user interface of any page will respond within 3 seconds. 
+* The system will accommodate high number of products and users without any fault. 
+* The system will be able to process a notification in 1 second or less. 
+
+### Safety Requirements
+We won't have to deal with security problems too much because this is an online platform. However, in order to prevent unnecessary risks and emergencies, the system would be able to warn other users who are breaking community standards and in case of emergency it will suspend the user immediately and in case of system failure automatically system data will be backed up. 
+
+### Security Requirements 
+* System will use secure database.
+* Normal user is unable to modify their information except the checkout information, they just read the information. 
+* System will have different type of user and every user should have access constraints. 
+
+### Software Quality Attributes 
+* Adaptability: We'll try to make it as adaptable as possible to fix problems.
+* Availability: The system will remain within the database and there will be no time constraints. It will support 24/7 operations. 
+* Usability: Software can be used again and again without distortion. 
+* Maintainability: To improve its reusability and efficiency, the platform will be maintainable efficiently and method will be written in such way that other developer could work and maintain as per need very easily. 
+* Accessibility: The admin and other users can access the system but the access level is controlled for each user according to their scope of work.  
