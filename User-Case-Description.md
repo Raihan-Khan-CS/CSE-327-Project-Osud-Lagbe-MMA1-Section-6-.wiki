@@ -1,5 +1,23 @@
-Use Case Description Osudh Lagbe
-### Title : Log In
+# Use Case Description Osudh Lagbe
+# Title : Log In
+### Actor : Admin, customer
+## Scenario:    
+* Customers can view login page. 
+* Admin can view login page. 
+
+### Pre Condition : 
+* Actors must register his/her valid user id, name, email id, password.
+* Actors Must have an internet connection and device
+* Customer must be in the customer list
+
+### Post Condition : 
+* If the use case was successful, the actor is now logged into the system.
+* If not the system state is unchanged. Due to network work errors, users and admin are unable to log in.
+
+### Exception: 
+* If in the precondition of the actor enters an invalid name and/or password, the system displays an error message. 
+* Required page not found. 
+* No database connection. 
 
 ### Title : Product Update
 
