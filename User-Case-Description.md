@@ -8,10 +8,78 @@ Use Case Description Osudh Lagbe
 ### Title : Shopping Cart Integration
 
 ### Title : Product Update
+## Actor : Admin
+## Scenario : 
+
+Admin can view the Admin Dashboard page.
+
+In the admin dashboard, there will be an option name Medicine List where an admin needs to enter generic names of medicine, medicine name, power, 
+quantity, and the updated price for adding a medicine successfully into the list.
+
+Admin can modify any information regarding medicine and its details.
+
+Admin can also delete a medicine from the list by choosing the delete medicine option from the Admin Dashboard.
+
+Admin can update this list at any time.
+
+## Pre Condition :
+
+•	The admin must have an internet connection.
+
+•	Admin must have login id and password.
+
+•	Medicines are available in the market.
+
+•	Medicines list is up to date regularly.
+
+## Post Condition :
+
+•	Successful: Successfully update about medicine to the site. Add a new medicine on the site with details or update any information such as the recent price of the product. Delete a medicine from the list.
+
+•	Unsuccessful: Due to a network work error admin can be unable to log in.
+
+## Exception :
+
+•	Required page not found.
+
+•	No database connection.
+
+•	Stock out medicine.
+
+•	Drug shortages in the market.
+
 
 ### Title : Search Product
 
 ### Title : Order System
+## Actor : 
+Admin, customer
+
+## Scenario: 
+To order medicine, the customer must provide his or her name, contact number, email address, and location. The customer has to choose the medicine he/she wants to order also enter the number of drugs he wishes to order.The customer need to choose how he wanted to pay. After receiving the order, the admin will verify each and every detail and check customer information is valid or not. And then when the admin confirm the order customer will buy medicine
+
+## Pre Condition :
+ 
+•	Actors must create an account on the system and have gadgets that can connect to the internet. 
+
+•	Actors are accustomed to online browsing and can engage with the website.
+
+•	To order medicine from home, the actor must be logged into the system.
+
+## Post Condition :
+
+•	Successful: The customer was able to order successfully.
+
+•	Unsuccessful: Customers are unable to order due to a lack of medicine.
+
+## Exception : 
+
+•	The server cannot handle an excessive number of requests.
+
+•	Server traffic can be caused by having too many users online at the same time.
+
+•	Error in User Input.
+
 
 ### Title : Payment Method
 
