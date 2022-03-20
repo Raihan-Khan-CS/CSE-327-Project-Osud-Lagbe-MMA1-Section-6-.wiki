@@ -205,6 +205,6 @@ We won't have to deal with security problems too much because this is an online 
 ### 3.2.3.Software Quality Attributes 
 * **Adaptability:** We'll try to make it as adaptable as possible to fix problems.
 * **Availability:** The system will remain within the database and there will be no time constraints. It will support 24/7 operations. 
-* **Usability: **Software can be used again and again without distortion. 
+* **Usability:** Software can be used again and again without distortion. 
 * **Maintainability:** To improve its reusability and efficiency, the platform will be maintainable efficiently and method will be written in such way that other developer could work and maintain as per need very easily. 
 * **Accessibility:** The admin and other users can access the system but the access level is controlled for each user according to their scope of work.  
