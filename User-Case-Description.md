@@ -99,7 +99,25 @@ To order medicine, the customer must provide his or her name, contact number, em
 •	Error in User Input.
 
 
-### Title : Payment Method
+# Title : Payment Method 
+## Actor : Admin , customer
+## Scenario: 
+When the customer will order then the admin will show a total payment slip. After that customer will choose cash on delivery or online payment and give a delivery address. admin will verify card, id, and all. Then admin will track the order and confirm his/her payment 
+
+## Pre Condition : 
+* Actors Must log in to the website. 
+* Actors must have an internet connection. 
+* Customer selects medicine and add cart. 
+* Medicine is in stock. 
+
+## Post Condition: 
+* If the user card is valid then he/she can pay successfully. 
+* If not due to network error , log in error any types error happened it will show unsuccessful
+
+## Exception :
+* Customer card has no money. 
+* The customer will show invalid information. 
+* Required page not found and no database connection.
 
 ### Title : Delivery System
 
