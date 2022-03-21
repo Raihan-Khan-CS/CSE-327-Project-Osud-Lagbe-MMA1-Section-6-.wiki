@@ -39,7 +39,7 @@
 
 ### Exception: 
 * Required page not found. 
-* No database connection.
+* Stock Out Medicine
 
 ## Title : Shopping Cart Integration
 
