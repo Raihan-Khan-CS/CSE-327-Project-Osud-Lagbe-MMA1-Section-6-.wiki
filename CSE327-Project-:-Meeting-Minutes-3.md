@@ -2,7 +2,7 @@ Date/Location:18-April-2022, Meetlink https://meet.google.com/smt-wevg-aix:cse32
 
 Decisions
 =========
-*Unit testing tool “Php Unit” is selected for the project.
+* Unit testing tool “Php Unit” is selected for the project.
 
 
 758877f.png)
