@@ -1,17 +1,23 @@
 
-Date/Location:5-March-2022 at 11:15 PM in Google Meet. 
+Date/Location:01-April-2022 at 11:15 PM in Google Meet. 
 Meeting ID: https://meet.google.com/aqy-ozbm-mnf   
 Information Updates/Reminders    
 =============================  
-* The next 6-8 weeks, we are going to work on a project.  
-* Everyone should be able to use git, github wiki’s, Trello, Slack.  
+We'll spend the next few days, focusing on a used case diagram, use case details, and a User Interface draft
   
 Decisions Needed  	  
 ================  	  
 * We need discussion for introduction part submission for the SRS and finally submit the SRS Introduction. 
-* Need to revise all elements of introduction Before Submission. 
-* Combined our work and upload the work on Trello. 
-* Need to revise all elements of introduction Before Submission. 
+* The decision about Coding Standards that will be used in the project.
+* The decision about Documentation Tolls that will be used in the project
+
+## General Items
+
+Assign two people to design a Use Case diagram.
+Assign two or three people to complete the use case details.
+Everyone should come up with their own UI(User Interface) draft.
+
+
 
 
 
