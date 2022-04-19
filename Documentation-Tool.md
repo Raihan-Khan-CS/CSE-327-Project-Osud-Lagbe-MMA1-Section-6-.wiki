@@ -1,18 +1,24 @@
-# Documentation Tool: Sphinx 
-## Installation Process: 
-Follow the steps showed in the YouTube Video below (Link Given):
-Link: [Installation ](https://www.youtube.com/watch?v=klNmZOOpSos)
+# Documentation Tool: laravel-doc 
+laravel-docIs a project used to generate documents, write documents through markdown, and provide web access to documents 
 
-## Using Sphinx: 
-Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from python source codes using “Sphnix” documentation tool (Link Given):
-Link: [Using Sphinx](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y)
+#  Installation requirements
+    PHP >= 7.0.0
+    Laravel >= 5 
+
+## Installation Process: 
+Follow the steps showed in the webpage below (Link Given):
+### Link: [Installation ](https://developpaper.com/laravel-documentation-tool/)
 
 ## Source Code Documentation Example: 
+## Writing common documents
+* stayresources/mds/docsCreate your MD file, such asdemo.md, add what you need,
+* Then toapp/Http/Controllers/Docs/LaravelDocController.phpOfindex_mdAdd data to access, for example:
 ### Source Code: 
-![Source Code Documentation Example](https://user-images.githubusercontent.com/60688441/162680474-3524b090-3e29-430b-b885-f3a6aef35743.jpeg) 
+![laravel-doc](https://user-images.githubusercontent.com/60688441/164065760-b3d74a3f-e5dc-4e73-8941-a9b4f866bcba.png)
+
 
 ### HTML Documentation: 
-![image](https://user-images.githubusercontent.com/60688441/162682420-0e4d2a0d-3b54-4cda-a2d5-7e132e0536f8.png)
+
 
 
 
