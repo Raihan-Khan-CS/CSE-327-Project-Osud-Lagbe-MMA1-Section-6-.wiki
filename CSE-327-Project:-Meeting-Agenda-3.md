@@ -1,25 +1,17 @@
 Meeting Agenda
 =============================
-Date/Location: 7-March-2022 at 11:00 in google meet https://meet.google.com/smt-wevg-aix
+Date/Location: 18-April-2022 at 11:00 in google meet https://meet.google.com/smt-wevg-aix
 
 **Information Updates/Reminder**
 =============================
-The next 6-8 weeks, we are going to work on a project.
-Everyone should be able to use git, github wiki’s, Trello, Slack.
-We will complete our SRS content the day after tomorrow 
+The next Day we will do the unit testing section on a project.
+We will complete our testing the content the day after tomorrow 
 
 Decisions Needed
 ================
-Decision will take about the overall content
-Decision will take how we will complete our SRS by tomorrow (8th March 2022)
+Unit testing tool “Php Unit” is selected for the project.
+Project database Schema 
 
 
 
-****General Items****
-
-
-
-*	Need to learn how to upload, fork, and other things about GitHub
-*	how the overall project work 
-*       what we will show our progress
 
