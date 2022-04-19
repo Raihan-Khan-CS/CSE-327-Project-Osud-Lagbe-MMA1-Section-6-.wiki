@@ -11,7 +11,7 @@ Decisions Needed
 * The decision about Coding Standards that will be used in the project.
 * The decision about Documentation Tolls that will be used in the project
 
-## General Items
+#  General Items
 
 Assign two people to design a Use Case diagram.
 Assign two or three people to complete the use case details.
