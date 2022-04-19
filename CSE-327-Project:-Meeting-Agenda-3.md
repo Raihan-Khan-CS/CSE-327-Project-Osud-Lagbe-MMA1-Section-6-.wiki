@@ -12,6 +12,9 @@ Decisions Needed
 Unit testing tool “Php Unit” is selected for the project.
 Project database Schema 
 
+General Items
+================
+Each team member should begin coding for a few functions.
 
 
 
